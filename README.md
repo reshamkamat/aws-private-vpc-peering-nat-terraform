@@ -182,3 +182,48 @@ curl https://example.com
 ### 4. Security Validation
 - Confirmed that instances do not have public IP addresses.
 - Verified that inbound internet traffic is blocked.
+
+How to Run 
+
+## How to Run This Project
+
+### Prerequisites
+
+- AWS account
+- AWS CLI installed
+- Terraform installed
+- AWS credentials configured
+
+### Clone repository
+
+git clone https://github.com/reshamkamat/aws-private-vpc-peering-nat-terraform.git
+
+cd aws-private-vpc-peering-nat-terraform
+
+### Initialize Terraform
+
+terraform init
+
+### Check execution plan
+
+terraform plan
+
+### Deploy infrastructure
+
+terraform apply
+
+Type **yes** when prompted.
+
+### Destroy infrastructure after testing
+
+terraform Destroy
+
+
+
+
+
+
+
+
+
+
